@@ -1,0 +1,158 @@
+--- Notebook cell 3 ---
+First natural frequency: 85.75 Hz
+Second natural frequency: 171.5 Hz
+
+
+--- Notebook cell 8 ---
+Dimensionless finite difference matrix:
+[[-2.  1.  0.]
+ [ 1. -2.  1.]
+ [ 0.  1. -2.]]
+
+Full state matrix shape:
+(6, 6)
+
+
+--- Notebook cell 13 ---
+Number of subintervals: 80
+Spatial step: 0.025000 m
+Time step: 0.00005831 s
+Maximum |R(z)|, unlined: 0.9988345747576385
+Maximum |R(z)|, lined: 0.9983531030354789
+
+
+--- Notebook cell 17 ---
+     n       dx (m)          Error      Order
+    20     0.100000   1.324094e-01        ---
+    40     0.050000   3.187222e-02     2.0546
+    80     0.025000   7.881745e-03     2.0157
+   160     0.012500   1.964898e-03     2.0041
+
+
+--- Notebook cell 20 ---
+        dt (s)          Error      Order
+  1.500000e-04   1.494064e-01        ---
+  7.500000e-05   9.914391e-03     3.9136
+  3.750000e-05   6.207321e-04     3.9975
+  1.875000e-05   3.878491e-05     4.0004
+  9.375000e-06   2.423490e-06     4.0003
+
+
+--- Notebook cell 23 ---
+Manufactured solution errors:
+n =  20, error = 1.584994e-02
+n =  40, error = 3.789733e-03
+n =  80, error = 9.354463e-04
+n = 160, error = 2.330945e-04
+Observed orders: [2.06430894 2.01836964 2.00474011]
+
+
+--- Notebook cell 27 ---
+    n      C    Unlined (Pa)      Lined (Pa)   Attenuation (dB)
+   40   0.80       0.1209664       0.0545473            6.91783
+   80   0.80       0.1218210       0.0546127            6.96857
+   80   0.40       0.1218211       0.0546127            6.96858
+  160   0.80       0.1220058       0.0546267            6.97951
+
+
+--- Notebook cell 30 ---
+Maximum unlined pressure: 0.12182097638927392 Pa
+Frequency of maximum pressure: 172.0 Hz
+First resonance peak: 86.0 Hz
+Center = 0.6 m: 6.969 dB
+Center = 1.0 m: 0.247 dB
+Center = 1.4 m: 6.969 dB
+Difference between measurement windows: 0.18252197315267846 %
+
+
+--- Notebook cell 33 ---
+Center = 0.6 m, Length = 0.2 m, Peak = 0.06672 Pa, Attenuation = 5.230 dB
+Center = 0.6 m, Length = 0.3 m, Peak = 0.05461 Pa, Attenuation = 6.969 dB
+Center = 0.6 m, Length = 0.5 m, Peak = 0.04061 Pa, Attenuation = 9.542 dB
+Center = 0.6 m, Length = 0.7 m, Peak = 0.03312 Pa, Attenuation = 11.313 dB
+Center = 0.6 m, Length = 0.9 m, Peak = 0.02852 Pa, Attenuation = 12.612 dB
+Center = 0.6 m, Length = 1.1 m, Peak = 0.02550 Pa, Attenuation = 13.584 dB
+Center = 1.0 m, Length = 0.2 m, Peak = 0.12057 Pa, Attenuation = 0.089 dB
+Center = 1.0 m, Length = 0.3 m, Peak = 0.11841 Pa, Attenuation = 0.247 dB
+Center = 1.0 m, Length = 0.5 m, Peak = 0.10907 Pa, Attenuation = 0.960 dB
+Center = 1.0 m, Length = 0.7 m, Peak = 0.09368 Pa, Attenuation = 2.281 dB
+Center = 1.0 m, Length = 0.9 m, Peak = 0.07603 Pa, Attenuation = 4.095 dB
+Center = 1.0 m, Length = 1.1 m, Peak = 0.05990 Pa, Attenuation = 6.166 dB
+Center = 1.4 m, Length = 0.2 m, Peak = 0.06672 Pa, Attenuation = 5.230 dB
+Center = 1.4 m, Length = 0.3 m, Peak = 0.05461 Pa, Attenuation = 6.969 dB
+Center = 1.4 m, Length = 0.5 m, Peak = 0.04061 Pa, Attenuation = 9.542 dB
+Center = 1.4 m, Length = 0.7 m, Peak = 0.03312 Pa, Attenuation = 11.313 dB
+Center = 1.4 m, Length = 0.9 m, Peak = 0.02852 Pa, Attenuation = 12.612 dB
+Center = 1.4 m, Length = 1.1 m, Peak = 0.02550 Pa, Attenuation = 13.583 dB
+
+Maximum RK4 amplification magnitude: 0.998826004693899
+All configurations stable: True
+Maximum measurement window difference: 0.17604486005265677 %
+
+
+--- Notebook cell 39 ---
+Configurations satisfying the design requirement:
+Center = 0.6 m, Length = 0.3 m, Attenuation = 6.969 dB
+Center = 0.6 m, Length = 0.5 m, Attenuation = 9.542 dB
+Center = 0.6 m, Length = 0.7 m, Attenuation = 11.313 dB
+Center = 0.6 m, Length = 0.9 m, Attenuation = 12.612 dB
+Center = 0.6 m, Length = 1.1 m, Attenuation = 13.584 dB
+Center = 1.0 m, Length = 1.1 m, Attenuation = 6.166 dB
+Center = 1.4 m, Length = 0.3 m, Attenuation = 6.969 dB
+Center = 1.4 m, Length = 0.5 m, Attenuation = 9.542 dB
+Center = 1.4 m, Length = 0.7 m, Attenuation = 11.313 dB
+Center = 1.4 m, Length = 0.9 m, Attenuation = 12.612 dB
+Center = 1.4 m, Length = 1.1 m, Attenuation = 13.583 dB
+
+Minimum investigated acceptable length:
+0.3 m
+Acceptable center locations:
+[0.6 1.4]
+
+
+--- Notebook cell 40 ---
+Center = 0.6 m, Length = 0.2 m, Peak pressure = 0.067009 Pa, Attenuation = 5.247 dB
+Center = 0.6 m, Length = 0.3 m, Peak pressure = 0.054863 Pa, Attenuation = 6.984 dB
+Center = 1.0 m, Length = 0.2 m, Peak pressure = 0.121336 Pa, Attenuation = 0.090 dB
+Center = 1.0 m, Length = 0.3 m, Peak pressure = 0.119138 Pa, Attenuation = 0.249 dB
+Center = 1.4 m, Length = 0.2 m, Peak pressure = 0.067009 Pa, Attenuation = 5.247 dB
+Center = 1.4 m, Length = 0.3 m, Peak pressure = 0.054863 Pa, Attenuation = 6.984 dB
+Refined n=160: length=0.2, center=0.6, attenuation=5.2396 dB, window change=0.0000%
+Refined n=160: length=0.3, center=0.6, attenuation=6.9752 dB, window change=0.0000%
+Refined n=160: length=0.2, center=1.4, attenuation=5.2396 dB, window change=0.0000%
+Refined n=160: length=0.3, center=1.4, attenuation=6.9752 dB, window change=0.0000%
+Refined n=160: length=0.9, center=1.0, attenuation=4.1329 dB, window change=0.0001%
+Refined n=160: length=1.1, center=1.0, attenuation=6.2069 dB, window change=0.0000%
+
+
+--- Notebook cell 43 ---
+Additional damping =   125.0 1/s, Attenuation = 4.155 dB
+Additional damping =   187.5 1/s, Attenuation = 5.674 dB
+Additional damping =   250.0 1/s, Attenuation = 6.969 dB
+Additional damping =   312.5 1/s, Attenuation = 8.096 dB
+Additional damping =   375.0 1/s, Attenuation = 9.094 dB
+
+
+--- Notebook cell 43 ---
+Strength  125.0 1/s: maximum |R| = 0.99873084
+Strength  187.5 1/s: maximum |R| = 0.99867904
+Strength  250.0 1/s: maximum |R| = 0.99862731
+Strength  312.5 1/s: maximum |R| = 0.99857565
+Strength  375.0 1/s: maximum |R| = 0.99852409
+
+
+--- Notebook cell 45 ---
+Sensitivity window checks:
+125.0 4.1551852639518305 0.014605894442703594
+187.5 5.674187084734471 0.004306059249366257
+250.0 6.9685670892299605 0.0012676052766426556
+312.5 8.095943197779555 0.0009149235133239282
+375.0 9.094364981218195 0.0008117098970922656
+Refined stability checks:
+0 1 0.9997084973108189
+0.2 0.6 0.9996785567421651
+0.3 0.6 0.9996566290336104
+0.2 1.4 0.9996785567421652
+0.3 1.4 0.9996566290336106
+0.9 1 0.9995369993677683
+1.1 1 0.9994154043427461
